@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:k_chart/showcase_screen.dart';
 
 import 'chart_example.dart';
+import 'handwritten_kline_screen.dart';
 
 /// ═══════════════════════════════════════════════════════════════════════════
 /// MAIN NAVIGATION SCREEN
@@ -136,6 +137,24 @@ class MainNavigationScreen extends StatelessWidget {
                                 MaterialPageRoute(
                                   builder: (context) =>
                                   const ChartExampleScreen(),
+                                ),
+                              ),
+                            ),
+                            const SizedBox(height: 16),
+                            // Original Examples Card
+                            _NavigationCard(
+                              title: 'Handwritten Kline',
+                              subtitle: 'Realistic simulation of K-line charts',
+                              icon: Icons.widgets_outlined,
+                              gradientColors: const [
+                                Color(0xFF667EEA),
+                                Color(0xFF764BA2)
+                              ],
+                              onTap: () => Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (context) =>
+                                  const HandwrittenKlineScreen(),
                                 ),
                               ),
                             ),
